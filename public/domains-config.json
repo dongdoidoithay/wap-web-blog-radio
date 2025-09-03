@@ -1,0 +1,247 @@
+{
+  "example.com": {
+    "domain": "example.com",
+    "name": "test domain",
+    "description": "Website description here",
+    "logo": "💻",
+    "active-default": "truyen-chu",
+    "theme": {
+      "primaryColor": "#10B981",
+      "secondaryColor": "#059669",
+      "accentColor": "#34D399",
+      "backgroundColor": "#F9FAFB",
+      "surfaceColor": "#FFFFFF",
+      "textPrimary": "#111827",
+      "textSecondary": "#6B7280",
+      "textMuted": "#9CA3AF",
+      "successColor": "#10B981",
+      "warningColor": "#F59E0B",
+      "errorColor": "#EF4444",
+      "infoColor": "#3B82F6",
+      "linkColor": "#10B981",
+      "linkHoverColor": "#059669",
+      "buttonColor": "#10B981",
+      "buttonTextColor": "#FFFFFF",
+      "borderColor": "#D1D5DB",
+      "borderLightColor": "#E5E7EB",
+      "focusColor": "#10B981",
+      "gradientFrom": "#10B981",
+      "gradientTo": "#059669"
+    },
+    "seo": {
+      "title": "Default Website Title",
+      "description": "Default website description",
+      "keywords": [
+        "keyword1",
+        "keyword2"
+      ],
+      "ogImage": "/og.jpg",
+      "googleAnalyticsId": "GA_EXAMPLE_ID",
+      "googleVerification": "google-verification-code",
+      "bingVerification": "bing-verification-code",
+      "yandexVerification": "yandex-verification-code",
+      "baiduVerification": "baidu-verification-code",
+      "naverVerification": "naver-verification-code",
+      "template": {
+        "detail": "%title% - %author% | %domain%",
+        "group": "%group% - %domain%",
+        "type": "%type% - %domain%"
+      }
+    },
+    "social": {
+      "facebook": "",
+      "twitter": "",
+      "instagram": "",
+      "youtube": ""
+    },
+    "cateChip": [
+      {
+        "id": "truyen-chu",
+        "name": "Truyện Chữ",
+        "description": "Truyện tu tiên, kiếm hiệp, huyền huyễn",
+        "api-path": "/api/novel-vn",
+        "active-default": true,
+        "type": "novel"
+      },
+      {
+        "id": "truyen-six",
+        "name": "Truyện 18+",
+        "description": "Truyện 18+  dành cho các bạn đam mê thể loại 18+",
+        "api-path": "/api/six-vn",
+        "active-default": false,
+        "type": "novel"
+      },
+      {
+        "id": "truyen-tranh",
+        "name": "Truyện tranh",
+        "description": "Tranh mục dành riêng cho cho các bạn đam mê wibu",
+        "api-path": "/api/manga-vn",
+        "active-default": false,
+        "type": "manga"
+      }
+    ],
+    "content": {}
+  },
+  "techblog.com": {
+    "domain": "techblog.com",
+    "name": "Tech Blog Hub 222",
+    "description": "Cập nhật tin tức công nghệ mới nhất, hướng dẫn lập trình và đánh giá sản phẩm.",
+    "logo": "💻",
+    "theme": {
+      "primaryColor": "#10B981",
+      "secondaryColor": "#059669",
+      "accentColor": "#34D399",
+      "backgroundColor": "#F9FAFB",
+      "surfaceColor": "#FFFFFF",
+      "textPrimary": "#111827",
+      "textSecondary": "#6B7280",
+      "textMuted": "#9CA3AF",
+      "successColor": "#10B981",
+      "warningColor": "#F59E0B",
+      "errorColor": "#EF4444",
+      "infoColor": "#3B82F6",
+      "linkColor": "#10B981",
+      "linkHoverColor": "#059669",
+      "buttonColor": "#10B981",
+      "buttonTextColor": "#FFFFFF",
+      "borderColor": "#D1D5DB",
+      "borderLightColor": "#E5E7EB",
+      "focusColor": "#10B981",
+      "gradientFrom": "#10B981",
+      "gradientTo": "#059669"
+    },
+    "seo": {
+      "title": "Default Website Title",
+      "description": "Default website description",
+      "keywords": [
+        "keyword1",
+        "keyword2"
+      ],
+      "ogImage": "/og.jpg",
+      "googleAnalyticsId": "GA_EXAMPLE_ID",
+      "googleVerification": "google-verification-code",
+      "bingVerification": "bing-verification-code",
+      "yandexVerification": "yandex-verification-code",
+      "baiduVerification": "baidu-verification-code",
+      "naverVerification": "naver-verification-code",
+      "template": {
+        "detail": "%title% - %author% | %domain%",
+        "group": "%group% - %domain%",
+        "type": "%type% - %domain%"
+      }
+    },
+    "social": {
+      "facebook": "",
+      "twitter": "",
+      "instagram": "",
+      "youtube": ""
+    },
+    "cateChip": [
+      {
+        "id": "truyen-chu",
+        "name": "Truyện Chữ",
+        "description": "Truyện tu tiên, kiếm hiệp, huyền huyễn",
+        "api-path": "/api/novel-vn",
+        "active-default": true,
+        "type": "novel"
+      },
+      {
+        "id": "truyen-six",
+        "name": "Truyện 18+",
+        "description": "Truyện 18+  dành cho các bạn đam mê thể loại 18+",
+        "api-path": "/api/six-vn",
+        "active-default": false,
+        "type": "novel"
+      },
+      {
+        "id": "truyen-tranh",
+        "name": "Truyện tranh",
+        "description": "Tranh mục dành riêng cho cho các bạn đam mê wibu",
+        "api-path": "/api/manga-vn",
+        "active-default": false,
+        "type": "manga"
+      }
+    ]
+  },
+  "lifestyle.com": {
+    "domain": "lifestyle.com",
+    "name": "Lifestyle Magazine",
+    "description": "Chia sẻ về cuộc sống, sức khỏe, du lịch và những điều thú vị trong cuộc sống.",
+    "logo": "🌟",
+    "theme": {
+      "primaryColor": "#10B981",
+      "secondaryColor": "#059669",
+      "accentColor": "#34D399",
+      "backgroundColor": "#F9FAFB",
+      "surfaceColor": "#FFFFFF",
+      "textPrimary": "#111827",
+      "textSecondary": "#6B7280",
+      "textMuted": "#9CA3AF",
+      "successColor": "#10B981",
+      "warningColor": "#F59E0B",
+      "errorColor": "#EF4444",
+      "infoColor": "#3B82F6",
+      "linkColor": "#10B981",
+      "linkHoverColor": "#059669",
+      "buttonColor": "#10B981",
+      "buttonTextColor": "#FFFFFF",
+      "borderColor": "#D1D5DB",
+      "borderLightColor": "#E5E7EB",
+      "focusColor": "#10B981",
+      "gradientFrom": "#10B981",
+      "gradientTo": "#059669"
+    },
+    "seo": {
+      "title": "Default Website Title",
+      "description": "Default website description",
+      "keywords": [
+        "keyword1",
+        "keyword2"
+      ],
+      "ogImage": "/og.jpg",
+      "googleAnalyticsId": "GA_EXAMPLE_ID",
+      "googleVerification": "google-verification-code",
+      "bingVerification": "bing-verification-code",
+      "yandexVerification": "yandex-verification-code",
+      "baiduVerification": "baidu-verification-code",
+      "naverVerification": "naver-verification-code",
+      "template": {
+        "detail": "%title% - %author% | %domain%",
+        "group": "%group% - %domain%",
+        "type": "%type% - %domain%"
+      }
+    },
+    "social": {
+      "facebook": "",
+      "twitter": "",
+      "instagram": "",
+      "youtube": ""
+    },
+    "cateChip": [
+      {
+        "id": "truyen-chu",
+        "name": "Truyện Chữ",
+        "description": "Truyện tu tiên, kiếm hiệp, huyền huyễn",
+        "api-path": "/api/novel-vn",
+        "active-default": true,
+        "type": "novel"
+      },
+      {
+        "id": "truyen-six",
+        "name": "Truyện 18+",
+        "description": "Truyện 18+  dành cho các bạn đam mê thể loại 18+",
+        "api-path": "/api/six-vn",
+        "active-default": false,
+        "type": "novel"
+      },
+      {
+        "id": "truyen-tranh",
+        "name": "Truyện tranh",
+        "description": "Tranh mục dành riêng cho cho các bạn đam mê wibu",
+        "api-path": "/api/manga-vn",
+        "active-default": false,
+        "type": "manga"
+      }
+    ]
+  }
+}
